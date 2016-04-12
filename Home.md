@@ -7,7 +7,7 @@ Welcome to the Macaulay2 Warwick Workshop 2016 wiki!
 - Bugs
 - "5 things I wish I knew"
 - Intro to Packages Documents
-- [[Git Information|git-info]]
+- [[Git Information|Information-about-git]]
 - Ask Dan and Mike
 - Future of M2
 - Participants
