@@ -1,1 +1,1 @@
-All bugs should be reported in GitHub as "issues" or you can fix them on your own and submit a pull request.  If you are not sure what this latter bit is about, then simply report it as an issue.   
+All bugs should be reported in GitHub as "issues" or you can fix them on your own and submit a pull request.  If you are not sure what this latter bit is about, then simply report it as an issue.  You can submit an issue by clicking on the issue tab and then use the `New Issue` button and go from there.  
