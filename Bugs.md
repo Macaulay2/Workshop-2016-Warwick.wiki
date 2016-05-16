@@ -1,0 +1,1 @@
+All bugs should be reported in GitHub as Issues.  
