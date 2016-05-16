@@ -61,10 +61,12 @@ Informal social gatherings encouraged
 <td>16:15-16:45</td>
 <td> Break </td>
 <td> Break </td>
+<td> Break </td>
 <td> Final Brief Presentations starting at 16:00</td>
 </tr>
 <tr>
 <td>16:45-18:00</td>
+<td> Projects </td>
 <td> Projects </td>
 <td> Projects </td>
 <td> Ask Dan & Mike and Future discussion (Finish between 17 and 17:30) </td>
