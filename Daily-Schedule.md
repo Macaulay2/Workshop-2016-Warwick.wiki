@@ -1,6 +1,9 @@
 ##### Arrive Sunday Night  
 Informal social gatherings encouraged
- 
+
+##### Monday Morning
+We will start promptly at 9am in   
+
 <table border="1">
 <tr>
 <td></td>
