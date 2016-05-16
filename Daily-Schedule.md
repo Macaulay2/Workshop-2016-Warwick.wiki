@@ -1,13 +1,6 @@
-##### Arrive Friday Night  
+##### Arrive Sunday Night  
 Informal social gatherings encouraged
-
-##### Saturday Morning
-(Depart Guest House around 8:40 am to arrive at Math Department Room LCB 219 by 9:00)
-
-9:00 Introductory Remarks  
-9:10 "Introduction to M2 Packages"  presentation  
-10:00 Groups begin working on their projects  
-
+ 
 <table border="1">
 <tr>
 <td></td>
@@ -18,10 +11,10 @@ Informal social gatherings encouraged
 </tr>
 <tr>
 <td>7:30-8:30 </td>
-<td>Breakfast at Hotel</td>
-<td>Breakfast at Hotel</td>
-<td>Breakfast at Hotel</td>
-<td>Breakfast at Hotel</td>
+<td>Breakfast </td>
+<td>Breakfast </td>
+<td>Breakfast </td>
+<td>Breakfast </td>
 </tr>
 <tr>
 <td>9:00-10:00</td>
@@ -47,21 +40,22 @@ Informal social gatherings encouraged
 <tr>
 <td>12:15-14:30</td>
 <td> Lunch  </td>
-<td> Group Lunch in the Commons  </td>
-<td> Projects until 1pm </td>
+<td> Lunch  </td>
+<td> Lunch </td>
 <td> Lunch </td>
 </tr>
 <tr>
 <td>14:30-15:30</td>
 <td rowspan = 2> Projects</td>
-<td> Ask Dan & Mike </td>
-<td rowspan = 4> Free Afternoon </td>
-<td> Projects </td>
+<td> Presentations </td>
+<td> Presentations </td>
+<td> Presentations </td>
 </tr>
 <tr>
 <td>15:30-16:15</td>
 <td> Projects </td>
-<td> Projects until 16:00 </td>
+<td> Projects </td>
+<td> Projects </td>
 </tr>
 <tr>
 <td>16:15-16:45</td>
@@ -73,7 +67,7 @@ Informal social gatherings encouraged
 <td>16:45-18:00</td>
 <td> Projects </td>
 <td> Projects </td>
-<td> Ask Dan & Mike and Future of M2 (Finish between 17 and 17:30) </td>
+<td> Ask Dan & Mike and Future discussion (Finish between 17 and 17:30) </td>
 </tr>
 <tr>
 <td>18:00-?</td>
