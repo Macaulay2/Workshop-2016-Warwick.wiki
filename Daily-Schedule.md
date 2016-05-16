@@ -91,9 +91,6 @@ We will start promptly at 9am in
 * Tuesday PM
   * 
 
-* Wednesday AM
-  * 
-
 * Wednesday PM
   * 
 
