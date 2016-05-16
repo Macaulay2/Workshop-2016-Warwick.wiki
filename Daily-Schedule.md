@@ -23,7 +23,7 @@ We will start promptly at 9am in
 <td>9:00-10:00</td>
 <td> Introductions and Getting Started</td>
 <td> Presentations</td>
-<td> Presentations </td>
+<td> Ask Dan & Mike </td>
 <td> Presentations </td>
 </tr>
 <tr>
