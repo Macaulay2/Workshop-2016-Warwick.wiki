@@ -7,10 +7,10 @@ We will start promptly at 9am in
 <table border="1">
 <tr>
 <td></td>
-<td>Saturday</td>
-<td>Sunday</td>
 <td>Monday</td>
 <td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
 </tr>
 <tr>
 <td>7:30-8:30 </td>
@@ -85,17 +85,22 @@ We will start promptly at 9am in
 
 === Presentation Speakers ===
 
-* Sunday AM
-  * Flash statements on the projects. 
-
-* Monday AM
-  * 
-
 * Tuesday AM
-  * 
+  * Flash statements on the projects. 
 
 * Tuesday PM
   * 
 
-=== Location ===
+* Wednesday AM
+  * 
+
+* Wednesday PM
+  * 
+
+* Thursday AM
+  * 
+
+* Thursday PM
+  * 
+
 
