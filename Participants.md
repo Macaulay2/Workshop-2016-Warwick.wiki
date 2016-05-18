@@ -1,4 +1,4 @@
-David Eisenbud
-Dan Grayson
-Mike Stillman
-Diane Maclagan
+* David Eisenbud  
+* Dan Grayson  
+* Mike Stillman  
+* Diane Maclagan  
