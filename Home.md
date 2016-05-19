@@ -1,6 +1,5 @@
 Welcome to the Macaulay2 Warwick Workshop 2016 wiki!
-- [Workshop Survey](https://www.surveymonkey.com/r/PYCVMJZ) 
-Please fill this out before you leave the workshop!
+
 - [[Daily Schedule]]
 - [[Projects]]
 - [Intro to Macaulay2 packages](https://github.com/Macaulay2/Workshop-2016-Warwick/blob/master/InformativePDFs/IntroToPackages.pdf)
