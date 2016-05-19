@@ -1,5 +1,5 @@
 Welcome to the Macaulay2 Warwick Workshop 2016 wiki!
-- [Warwick2016 Workshop Survey](https://www.surveymonkey.com/r/PYCVMJZ) 
+- [Workshop Survey](https://www.surveymonkey.com/r/PYCVMJZ) 
 Please fill this out before you leave the workshop!
 - [[Daily Schedule]]
 - [[Projects]]
