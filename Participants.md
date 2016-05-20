@@ -6,4 +6,6 @@
 * Bach Tran
 * Christian Bopp
 * Paolo Tripoli
-* Guillem Blanco
+* Guillen Blanco
+* Sara Lamboglia
+
