@@ -8,4 +8,5 @@
 * Paolo Tripoli
 * Guillen Blanco
 * Sara Lamboglia
+* Alessio Sammartano
 
