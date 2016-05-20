@@ -14,4 +14,4 @@
 * Lars Kastner
 * Branden Stone
 * Dima Pasechnik
-
+* Magda Zajaczkowska
