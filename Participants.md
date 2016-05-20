@@ -15,3 +15,4 @@
 * Branden Stone
 * Dima Pasechnik
 * Magda Zajaczkowska
+* Khaled Alhazmy
