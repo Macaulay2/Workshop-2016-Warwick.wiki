@@ -4,3 +4,4 @@
 * Diane Maclagan  
 * Kaie Kubjas
 * Bach Tran
+* Christian Bopp
