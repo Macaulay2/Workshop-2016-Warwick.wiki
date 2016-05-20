@@ -11,4 +11,5 @@
 * Alessio Sammartano
 * Florent Martin
 * Alicia Tocino
+* Lars Kastner
 
