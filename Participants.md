@@ -10,4 +10,5 @@
 * Sara Lamboglia
 * Alessio Sammartano
 * Florent Martin
+* Alicia Tocino
 
