@@ -5,3 +5,4 @@
 * Kaie Kubjas
 * Bach Tran
 * Christian Bopp
+* Paolo Tripoli
