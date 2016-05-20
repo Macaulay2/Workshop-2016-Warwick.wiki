@@ -6,3 +6,4 @@
 * Bach Tran
 * Christian Bopp
 * Paolo Tripoli
+* Guillem Blanco
