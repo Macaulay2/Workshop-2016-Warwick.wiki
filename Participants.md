@@ -12,4 +12,5 @@
 * Florent Martin
 * Alicia Tocino
 * Lars Kastner
+* Branden Stone
 
