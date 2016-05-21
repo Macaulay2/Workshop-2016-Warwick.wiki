@@ -1,3 +1,4 @@
+* Kathlén Kohn
 * Khaled Alhazmy
 * Carlos Améndola
 * Christian Bopp
