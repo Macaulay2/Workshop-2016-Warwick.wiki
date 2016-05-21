@@ -22,7 +22,7 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 <tr>
 </tr>
 <tr>
-<td>10:15-12:15</td>
+<td>10:15-12:30</td>
 <td> Projects  </td>
 <td> Projects </td>
 <td> Projects </td>
