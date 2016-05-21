@@ -47,7 +47,8 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 <td> Tea </td>
 <td> Tea </td>
 <td> Tea </td>
-<td> Tea </td>
+</tr>
+<tr>
 <td>15:30-18:00 </td>
 <td> Projects </td>
 <td> Projects </td>
