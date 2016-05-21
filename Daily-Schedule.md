@@ -1,3 +1,5 @@
+This schedule is subject to change.  
+
 ##### Arrive Sunday Night  
 Dinner in Kenilworth
 
