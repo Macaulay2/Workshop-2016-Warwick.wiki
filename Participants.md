@@ -11,6 +11,7 @@
 * Diane Maclagan  
 * Florent Martin
 * Dima Pasechnik
+* Sara Perna
 * Alessio Sammartano
 * Anna Seigal
 * [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith/)
