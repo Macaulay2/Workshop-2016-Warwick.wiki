@@ -1,5 +1,6 @@
 * Khaled Alhazmy
 * Carlos Améndola
+* Jennifer Biermann 
 * Christian Bopp
 * Guillen Blanco
 * David Eisenbud  
