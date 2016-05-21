@@ -12,6 +12,7 @@
 * Florent Martin
 * Dima Pasechnik
 * Alessio Sammartano
+* Anna Seigal
 * [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith/)
 * Mike Stillman  
 * Branden Stone
