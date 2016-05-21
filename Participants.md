@@ -9,7 +9,7 @@
 * Kathlén Kohn
 * Kaie Kubjas
 * Sara Lamboglia
-* Diane Maclagan  
+* [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
 * Florent Martin
 * Dima Pasechnik
 * Sara Perna
