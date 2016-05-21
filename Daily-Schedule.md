@@ -37,7 +37,7 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 </tr>
 <tr>
 <td>14:00-15:00</td>
-<td rowspan = 2> Projects</td>
+<td> Projects</td>
 <td> Presentations </td>
 <td> Presentations </td>
 <td> Presentations </td>
@@ -47,9 +47,11 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 <td> Tea </td>
 <td> Tea </td>
 <td> Tea </td>
+<td> Tea </td>
 </tr>
 <tr>
 <td>15:30-18:00 </td>
+<td> Projects</td>
 <td> Projects </td>
 <td> Projects </td>
 <td> Projects </td>
