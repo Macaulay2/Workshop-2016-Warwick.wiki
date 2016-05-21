@@ -1,4 +1,3 @@
-* Kathlén Kohn
 * Khaled Alhazmy
 * Carlos Améndola
 * Christian Bopp
@@ -6,6 +5,7 @@
 * David Eisenbud  
 * Dan Grayson  
 * Lars Kastler
+* Kathlén Kohn
 * Kaie Kubjas
 * Sara Lamboglia
 * Diane Maclagan  
