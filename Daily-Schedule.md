@@ -1,8 +1,8 @@
 ##### Arrive Sunday Night  
-Informal social gatherings encouraged
+Dinner in Kenilworth
 
 ##### Monday Morning
-We will start promptly at 9am in   
+We will start promptly at 9am in MS.03 (Zeeman building)
 
 <table border="1">
 <tr>
@@ -13,13 +13,6 @@ We will start promptly at 9am in
 <td>Thursday</td>
 </tr>
 <tr>
-<td>7:30-8:30 </td>
-<td>Breakfast </td>
-<td>Breakfast </td>
-<td>Breakfast </td>
-<td>Breakfast </td>
-</tr>
-<tr>
 <td>9:00-10:00</td>
 <td> Introductions and Getting Started</td>
 <td> Presentations</td>
@@ -27,11 +20,6 @@ We will start promptly at 9am in
 <td> Presentations </td>
 </tr>
 <tr>
-<td>10:00-10:15</td>
-<td> Break </td>
-<td> Break </td>
-<td> Break </td>
-<td> Break </td>
 </tr>
 <tr>
 <td>10:15-12:15</td>
@@ -41,43 +29,43 @@ We will start promptly at 9am in
 <td> Projects </td>
 </tr>
 <tr>
-<td>12:15-14:30</td>
+<td>12:30-14:00</td>
 <td> Lunch  </td>
 <td> Lunch  </td>
 <td> Lunch </td>
 <td> Lunch </td>
 </tr>
 <tr>
-<td>14:30-15:30</td>
+<td>14:00-15:00</td>
 <td rowspan = 2> Projects</td>
 <td> Presentations </td>
 <td> Presentations </td>
 <td> Presentations </td>
 </tr>
 <tr>
-<td>15:30-16:15</td>
-<td> Projects </td>
-<td> Projects </td>
-<td> Projects </td>
-</tr>
-<tr>
-<td>16:15-16:45</td>
-<td> Break </td>
-<td> Break </td>
-<td> Break </td>
-<td> Final Brief Presentations starting at 16:00</td>
-</tr>
-<tr>
-<td>16:45-18:00</td>
+<td>15:00-15:30</td>
+<td> Tea </td>
+<td> Tea </td>
+<td> Tea </td>
+<td> Tea </td>
+<td>15:30-18:00 </td>
 <td> Projects </td>
 <td> Projects </td>
 <td> Projects </td>
 <td> Ask Dan & Mike and Future discussion (Finish between 17 and 17:30) </td>
 </tr>
 <tr>
+<tr>
+<td>16:45-18:00</td>
+<td> Projects </td>
+<td> Projects </td>
+<td> Projects </td>
+
+</tr>
+<tr>
 <td>18:00-?</td>
-<td> Dinner on your own </td>
-<td> Dinner on your own </td>
+<td> Wine reception in common room </td>
+<td> Dinner in common room </td>
 <td> Dinner on your own </td>
 <td> Dinner on your own </td>
 </tr>
@@ -86,7 +74,7 @@ We will start promptly at 9am in
 === Presentation Speakers ===
 
 * Tuesday AM
-  * Flash statements on the projects. 
+  * 
 
 * Tuesday PM
   * 
