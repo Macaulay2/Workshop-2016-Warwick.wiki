@@ -4,7 +4,7 @@
 * Guillen Blanco
 * David Eisenbud  
 * Dan Grayson  
-* Lars Kastler
+* Lars Kastner
 * Kathlén Kohn
 * Kaie Kubjas
 * Sara Lamboglia
