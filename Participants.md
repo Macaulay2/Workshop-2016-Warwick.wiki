@@ -3,8 +3,8 @@
 * Jennifer Biermann 
 * Christian Bopp
 * Guillen Blanco
-* David Eisenbud  
-* Dan Grayson  
+* [David Eisenbud](https://www.msri.org/~de/)
+* [Dan Grayson](http://www.math.uiuc.edu/~dan/)
 * Lars Kastner
 * Kathlén Kohn
 * Kaie Kubjas
@@ -16,7 +16,7 @@
 * Alessio Sammartano
 * Anna Seigal
 * [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith/)
-* Mike Stillman  
+* [Mike Stillman](http://www.math.cornell.edu/~mike/)  
 * Branden Stone
 * Alicia Tocino
 * Bach Tran
