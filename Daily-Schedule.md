@@ -79,8 +79,6 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 
 === Presentation Speakers ===
 
-* Tuesday AM
-  * 
 
 * Tuesday PM
   * 
