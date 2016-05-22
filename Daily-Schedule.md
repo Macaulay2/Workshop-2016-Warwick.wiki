@@ -15,13 +15,18 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 <td>Thursday</td>
 </tr>
 <tr>
-<td>9:00-10:00</td>
-<td> Introductions and Getting Started</td>
-<td> Ask Dan & Mike (until 9:30) </td>
-<td> Presentations</td>
-<td> Presentations </td>
+<td>9:00-9:30</td>
+<td> <td rowspan = 2> Introductions and Getting Started</td>
+<td> Ask Dan & Mike  </td>
+<td> <td rowspan = 2> Presentations</td>
+<td> <td rowspan = 2> Presentations </td>
 </tr>
 <tr>
+<td>9:00-9:30</td>
+<td> <td rowspan = 2> Introductions and Getting Started</td>
+<td> Ask Dan & Mike  </td>
+<td> <td rowspan = 2> Presentations</td>
+<td> <td rowspan = 2> Presentations </td>
 </tr>
 <tr>
 <td>10:15-12:30</td>
@@ -86,5 +91,4 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 
 * Thursday PM
   * 
-
 
