@@ -2,7 +2,7 @@
 * Carlos Améndola
 * Jennifer Biermann 
 * Christian Bopp
-* Guillen Blanco
+* Guillem Blanco
 * [David Eisenbud](https://www.msri.org/~de/)
 * [Dan Grayson](http://www.math.uiuc.edu/~dan/)
 * Lars Kastner
