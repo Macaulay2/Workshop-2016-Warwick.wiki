@@ -17,8 +17,8 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 <tr>
 <td>9:00-10:00</td>
 <td> Introductions and Getting Started</td>
+<td> Ask Dan & Mike (until 9:30) </td>
 <td> Presentations</td>
-<td> Ask Dan & Mike </td>
 <td> Presentations </td>
 </tr>
 <tr>
