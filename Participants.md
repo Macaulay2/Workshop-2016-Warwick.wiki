@@ -17,7 +17,7 @@
 * Anna Seigal
 * [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith/)
 * [Mike Stillman](http://www.math.cornell.edu/~mike/)  
-* Branden Stone
+* [Branden Stone](http://math.adelphi.edu/~bstone/)
 * Alicia Tocino
 * Bach Tran
 * Paolo Tripoli
