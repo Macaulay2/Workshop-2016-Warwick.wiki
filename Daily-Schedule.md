@@ -43,10 +43,10 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 <td> Ask Dan and Mike </td>
 </tr>
 <tr>
-<td>14:00-15:00</td>
+<td>14:15-15:00</td>
 <td> Projects</td>
 <td> Presentations </td>
-<td> Presentations </td>
+<td> Ask Dan & Mike and Future discussion (Finish between 17 and 17:30) </td>
 <td> Presentations </td>
 </tr>
 <tr>
@@ -61,7 +61,7 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 <td> Projects</td>
 <td> Projects </td>
 <td> Projects </td>
-<td> Ask Dan & Mike and Future discussion (Finish between 17 and 17:30) </td>
+<td> Summary presentations and future plans for projects</td>
 </tr>
 <tr>
 <tr>
