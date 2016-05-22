@@ -83,7 +83,7 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 * Tuesday PM
   * 
 
-* Wednesday PM
+* Wednesday AM
   * 
 
 * Thursday AM
