@@ -23,4 +23,4 @@
 * Paolo Tripoli
 * Magda Zajaczkowska
 * Nina Otter
-* Anton Leykin
+* [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
