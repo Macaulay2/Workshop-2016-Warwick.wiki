@@ -12,3 +12,4 @@ Welcome to the Macaulay2 Warwick Workshop 2016 wiki!
 - [[Future of M2]]
 - [[Participants]]
 - [[City & Travel Information]]
+- [[Restaurant bills]]
