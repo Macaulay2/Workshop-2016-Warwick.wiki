@@ -1,1 +1,1 @@
-May 22, Queen and Castle: ![our restaurant bill](https://goo.gl/photos/FehfQJBb3FzHroiX7)
+May 22, Queen and Castle: [our restaurant bill](https://goo.gl/photos/FehfQJBb3FzHroiX7)
