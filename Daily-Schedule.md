@@ -39,7 +39,7 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 <td>14:00-14:15</td>
 <td> Ask Dan and Mike </td>
 <td> Ask Dan and Mike </td>
-<td> Presentation </td>
+< td rowspan = 2>Presentation </td>
 <td> Ask Dan and Mike </td>
 </tr>
 <tr>
@@ -91,4 +91,3 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 
 * Thursday PM
   * 
-
