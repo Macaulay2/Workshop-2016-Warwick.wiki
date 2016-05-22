@@ -4,7 +4,7 @@ The following is an incomplete list of some of the projects that might be worked
 * GfanInterface2.m2  (in particular tropical functions)
 * Add interfaces for the tropical functions to Polymake
 * Improve polyhedral functionality (shift towards lazy evaluation)
-* D-modules
+* D-modules (computing Kashiwara operator, [Theorem 6.3](http://www.kurims.kyoto-u.ac.jp/~kenkyubu/kashiwara/Bfunct.pdf); knowledge of D-modules is _not_ required; general commutative algebra knowledge is)
 * RandomIdeal.m2 and ResidualIntersections.m2
 * Connections to other programs (e.g. Sage, Maple,...)
 * Numerical algebraic geometry
