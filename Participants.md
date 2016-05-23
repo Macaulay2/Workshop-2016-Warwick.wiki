@@ -28,3 +28,4 @@
 * Jeff Sommars
 * Nathan Bliss
 * [André Wagner](http://page.math.tu-berlin.de/~wagner/)
+* Jakob Kroeker
