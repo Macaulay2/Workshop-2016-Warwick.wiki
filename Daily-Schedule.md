@@ -49,7 +49,7 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 <td>14:15-15:00</td>
 <td> Projects</td>
 <td> Presentations </td>
-<td> Presentations </td>
+<td> Projects </td>
 </tr>
 <tr>
 <td>15:00-15:30</td>
