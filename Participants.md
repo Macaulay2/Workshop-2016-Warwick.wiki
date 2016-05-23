@@ -12,6 +12,7 @@
 * [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
 * Florent Martin
+* Nina Otter
 * Dima Pasechnik
 * Sara Perna
 * Alessio Sammartano
@@ -24,4 +25,3 @@
 * Paolo Tripoli
 * [Jan Verschelde](http://www.math.uic.edu/~jan/)
 * Magda Zajaczkowska
-* Nina Otter
