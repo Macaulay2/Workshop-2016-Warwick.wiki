@@ -1,6 +1,18 @@
 * Question: How can we hard-code the path for a package?
 One solution: The path command tells you the order that M2 looks for a package (or other command).  To set the path:
 path = prepend( "DIRECTORY NAME", path)
+(you could also use join({"DIRECTORY NAME"}, path) )
 
 You may want to put this in your init.m2 file.  You can find out where this from the command
 applicationDirectory()
+
+Second solution: loadPackage("PACKAGE NAME", File => "FILE NAME WITH PATH")
+
+* Question:  Difference between loadPackage and installPackage and needsPackage
+Answer:  load just loads.  install also makes documentation.  needs will only load if it hasn't been loaded.
+
+Useful command:
+uninstallAllPackages()
+
+
+
