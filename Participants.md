@@ -25,3 +25,4 @@
 * Paolo Tripoli
 * [Jan Verschelde](http://www.math.uic.edu/~jan/)
 * Magda Zajaczkowska
+* Jeff Sommars
