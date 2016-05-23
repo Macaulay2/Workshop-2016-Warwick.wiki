@@ -84,7 +84,7 @@ We will start promptly at 9am in MS.03 (Zeeman building)
   * David Eisenbud -- residual intersections
 
 * Wednesday AM
-  * 
+  * Milena Hering -- toric vector bundles
 
 * Thursday AM
   * 
