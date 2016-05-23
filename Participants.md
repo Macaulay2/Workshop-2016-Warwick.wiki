@@ -9,6 +9,7 @@
 * Kathlén Kohn
 * Kaie Kubjas
 * Sara Lamboglia
+* [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
 * Florent Martin
 * Dima Pasechnik
@@ -24,4 +25,3 @@
 * [Jan Verschelde](http://www.math.uic.edu/~jan/)
 * Magda Zajaczkowska
 * Nina Otter
-* [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
