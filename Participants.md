@@ -21,6 +21,7 @@
 * Alicia Tocino
 * Bach Tran
 * Paolo Tripoli
+* [Jan Verschelde](http://www.math.uic.edu/~jan/)
 * Magda Zajaczkowska
 * Nina Otter
 * [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
