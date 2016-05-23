@@ -8,3 +8,4 @@ The following is an incomplete list of some of the projects that might be worked
 * RandomIdeal.m2 and ResidualIntersections.m2
 * Connections to other programs (e.g. Sage, Maple,...)
 * Numerical algebraic geometry
+* [InfiniteTests](https://github.com/jakobkroeker/infiniteTests.M2), a framework for random testing
