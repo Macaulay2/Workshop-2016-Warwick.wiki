@@ -59,3 +59,4 @@ more than the previous line, and that everything else in the same block at the s
 
 Questions for Wednesday:
 * Discuss installPackage vs loadPackage with configurations
+* Defining polynomial rings inside a function without clashing with user symbols
