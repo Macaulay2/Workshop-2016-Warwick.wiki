@@ -14,5 +14,8 @@ Answer:  load just loads.  install also makes documentation.  needs will only lo
 Useful command:
 uninstallAllPackages()
 
+* All projects should either update the projects on the wiki, or have a Readme.md in the project directory.
+
+* Careful about checking in back-up files (e.g. name~ back-up files from emacs).
 
 
