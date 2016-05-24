@@ -61,7 +61,7 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 <tr>
 <td>15:30-18:00 </td>
 <td> Projects</td>
-<td> Projects </td>
+<td> Projects (not A1.01) </td>
 <td> Projects </td>
 <td> Summary presentations and future plans for projects</td>
 </tr>
