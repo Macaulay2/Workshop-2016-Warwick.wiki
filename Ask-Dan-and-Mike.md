@@ -36,6 +36,12 @@ but not the master.
 After >>>>>> HUGE NUMBER
 is the part that's on the master but not your machine.
 
-Dan has an option that also gives the material in a common ancestor.
+Dan has an option that also gives the material in a common ancestor.  To get this, type (at the terminal)
+git config --global merge.conflictstyle diff3
 
 Edit this file to delete the wrong stuff.  Then do a "git commit"
+
+* You need to do a git pull and git push immediately afterwards.  One way to do this is 
+git pull && git push
+
+The && means "only do the push if the pull works"
