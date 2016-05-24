@@ -54,3 +54,4 @@ more than the previous line, and that everything else in the same block at the s
 * Methods that are overloaded are not listed on the front page of the documentation page, but they are available under the index page.
 * Question:  Is it ok to have private functions?  Answer - yes.  If you don't export them they won't show up.
 * Question:  What's the difference between a function and a method?
+* Question:  Do free resolutions for a monomial ideal take the fact that it's a monomial ideal into account?  Answer: No, not at the moment, though some other commands do take monomial improvements into account.
