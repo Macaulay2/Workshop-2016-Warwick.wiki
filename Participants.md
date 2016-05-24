@@ -11,7 +11,7 @@
 * Sara Lamboglia
 * [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
-* Florent Martin
+* [Florent Martin](http://homepages.uni-regensburg.de/~maf55605/)
 * Nina Otter
 * Dima Pasechnik
 * Sara Perna
