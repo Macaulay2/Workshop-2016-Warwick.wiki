@@ -28,5 +28,6 @@ git reset HEAD DIRNAME/FILENAME
 
 * To get man pages in emacs:  Meta-x Man
 
-* 
+* "git rm FILENAME" to remove file.
+"git rm --cached FILENAME"
 
