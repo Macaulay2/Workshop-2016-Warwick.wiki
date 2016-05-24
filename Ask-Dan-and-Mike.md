@@ -1,4 +1,4 @@
-* Question: How can we hard-code the path for a package?
+* * Question: How can we hard-code the path for a package?
 One solution: The path command tells you the order that M2 looks for a package (or other command).  To set the path:
 path = prepend( "DIRECTORY NAME", path)
 (you could also use join({"DIRECTORY NAME"}, path) )
@@ -26,4 +26,7 @@ If there were some files in that directory you didn't want to commit, do
 git reset HEAD DIRNAME/FILENAME   
 (capitalisation on HEAD).
 
+* To get man pages in emacs:  Meta-x Man
+
+* 
 
