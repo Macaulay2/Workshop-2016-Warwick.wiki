@@ -31,3 +31,11 @@ git reset HEAD DIRNAME/FILENAME
 * "git rm FILENAME" to remove file.
 "git rm --cached FILENAME"
 
+* To merge:  You see  <<<<< HEAD   and ========= surrounding what is on your machine
+but not the master.
+After >>>>>> HUGE NUMBER
+is the part that's on the master but not your machine.
+
+Dan has an option that also gives the material in a common ancestor.
+
+Edit this file to delete the wrong stuff.  Then do a "git commit"
