@@ -43,7 +43,7 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 <td> Ask Dan and Mike </td>
 <td> Ask Dan and Mike </td>
 <td rowspan = 2> Mike Stillman: Computing in Algebraic Geometry with Macaulay 2
-(Algebraic Geometry seminar)  </td>
+(Algebraic Geometry seminar - B3.03)  </td>
 <td> Ask Dan and Mike </td>
 </tr>
 <tr>
