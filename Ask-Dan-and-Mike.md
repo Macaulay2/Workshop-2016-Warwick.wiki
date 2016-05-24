@@ -45,3 +45,5 @@ Edit this file to delete the wrong stuff.  Then do a "git commit"
 git pull && git push
 
 The && means "only do the push if the pull works"
+
+* [How to use emacs as an editor instead of vi with git - someone else to fill in]
