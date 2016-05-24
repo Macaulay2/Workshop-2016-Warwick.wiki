@@ -18,4 +18,12 @@ uninstallAllPackages()
 
 * Careful about checking in back-up files (e.g. name~ back-up files from emacs).
 
+* To add a directory to git:  
+git add DIRNAME
+git commit
+
+If there were some files in that directory you didn't want to commit, do
+git reset HEAD DIRNAME/FILENAME   
+(capitalisation on HEAD).
+
 
