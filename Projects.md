@@ -9,3 +9,4 @@ The following is an incomplete list of some of the projects that might be worked
 * Connections to other programs (e.g. Sage, Maple,...)
 * Numerical algebraic geometry
 * [InfiniteTests](https://github.com/jakobkroeker/infiniteTests.M2), a framework for random testing
+* Polyhedra.m2: Refactoring, adding tests, interfacing the polymake callable library.
