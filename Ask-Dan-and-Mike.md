@@ -47,3 +47,10 @@ git pull && git push
 The && means "only do the push if the pull works"
 
 * [How to use emacs as an editor instead of vi with git - someone else to fill in]
+
+* Discussion on simpleDoc.  The amount of space is not important - it just matters that intentation is 
+more than the previous line, and that everything else in the same block at the same level is intented to the same level.  
+* We also discussed headings and text sections.  See for example CompleteIntersectionResolutions.m2.  Some more information (with a different method) is discussed in the doc help page under simpleDoc.
+* Methods that are overloaded are not listed on the front page of the documentation page, but they are available under the index page.
+* Question:  Is it ok to have private functions?  Answer - yes.  If you don't export them they won't show up.
+* Question:  What's the difference between a function and a method?
