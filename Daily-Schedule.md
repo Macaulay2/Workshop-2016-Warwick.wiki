@@ -93,7 +93,7 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 * Thursday AM
   * Branden Stone-Visualize.m2
   * Polyhedra.m2
-  * 
+  * Jeff Sommars/Nathan Bliss: Exploiting Symmetry
 
 * Thursday PM (Project summaries)
   * A representative from each group explains for their plans the next day, next week, next month, and next year.
