@@ -86,8 +86,8 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 
 * Wednesday AM
   * Milena Hering—toric vector bundles
-  * Sara Lamboglia-Tropical.m2
-  * Diego Cifuentes-Numerical
+  * Sara Lamboglia—Tropical.m2
+  * Diego Cifuentes—Numerical
 
 * Thursday AM
   * 
