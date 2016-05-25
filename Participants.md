@@ -23,6 +23,7 @@
 * Alicia Tocino
 * Bach Tran
 * Paolo Tripoli
+* Nasrin Altafi
 * [Jan Verschelde](http://www.math.uic.edu/~jan/)
 * Magda Zajaczkowska
 * Jeff Sommars
