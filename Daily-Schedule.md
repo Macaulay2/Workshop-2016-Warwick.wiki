@@ -85,7 +85,7 @@ We will start promptly at 9am in MS.03 (Zeeman building)
   * David Eisenbud—residual intersections
 
 * Wednesday AM
-  * Bernd Sturmfels—??
+  * Bernd Sturmfels—visual event surfaces
   * Milena Hering—toric vector bundles
   * Sara Lamboglia—Tropical.m2
   * Diego Cifuentes—Numerical
