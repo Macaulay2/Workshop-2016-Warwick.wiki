@@ -26,6 +26,7 @@ This is the wiki page of the tropical project.
 
 ## Work for 'next week': ##
 - Adding methods, rewrite **'gfanInterface2.m2'**. 
+  (adapt to Polyhedra.m2, the prefix bug, handle empty varieties, handle symmetries)
 - Interaction with **'Polymake'** consistent.
 - Fix bug in tropicalVariety(Ideal) (DM to do). 
 - tropicalVariety can take any ideal without monomials 
