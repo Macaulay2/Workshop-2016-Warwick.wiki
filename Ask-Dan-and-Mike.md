@@ -26,6 +26,8 @@ If there were some files in that directory you didn't want to commit, do
 git reset HEAD DIRNAME/FILENAME   
 (capitalisation on HEAD).
 
+Since git only tracks files, you cannot add an empty directory.
+
 * To get man pages in emacs:  Meta-x Man
 
 * "git rm FILENAME" to remove file.
