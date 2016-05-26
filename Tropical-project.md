@@ -52,3 +52,5 @@ Specific goals:
    (once that's public) and Polymake.
  - Handle non-constant coefficients
  - Handle tropical projective space (more generally tropical toric varieties)
+ - Tropical convexity
+ - 
