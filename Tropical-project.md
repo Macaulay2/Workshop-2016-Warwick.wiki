@@ -53,4 +53,4 @@ Specific goals:
  - Handle non-constant coefficients
  - Handle tropical projective space (more generally tropical toric varieties)
  - Tropical convexity
- - 
+ - Add libraries of examples (e.g. Bergman fans of matroids, tropical curves of low degrees)
