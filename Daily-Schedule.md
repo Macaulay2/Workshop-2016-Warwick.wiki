@@ -103,3 +103,4 @@ We will start promptly at 9am in MS.03 (Zeeman building)
     * Alessio Sammartano - Residual Intersections
     * Andre Wagner - Polyhedra
     * Sara Perna and Alicia Tocino - Tangential Surface
+    * Kaie Kubjas - Numerical Algebraic Geometry
