@@ -49,4 +49,4 @@ Many functions should have several different strategies implemented
 Specific goals:	
  - have stable intersection working with both the new gfan version
    (once that's public) and Polymake.
-
+ - Handle non-constant coefficients
