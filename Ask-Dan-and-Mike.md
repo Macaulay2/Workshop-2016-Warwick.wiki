@@ -60,7 +60,8 @@ more than the previous line, and that everything else in the same block at the s
 
 
 One option is newRing ( oldRing, options).  e.g. S = newRing(R, MonomialOrder=>Lex)
-Question: What's the best way to add one more variable to a ring?
+
+* Question: What's the best way to add one more variable to a ring?
 If the old ring is B, another is C=B[t,Join => false]
 Another is C=B[t], but then C is bigraded.
 The command flattenRing  takes a nested ring (B[R[t],s][a]) and get one ring with all the variables at the same height.  
