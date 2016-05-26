@@ -63,6 +63,3 @@ If the old ring is B, another is C=B[t,Join => false]
 Another is C=B[t], but then C is bigraded.
 The command flattenRing  takes a nested ring (B[R[t],s][a]) and get one ring with all the variables at the same height.  
 
-
-Questions for Thursday:
-* Defining polynomial rings inside a function without clashing with user symbols
