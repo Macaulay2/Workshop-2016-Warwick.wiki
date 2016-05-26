@@ -6,7 +6,11 @@ This is the wiki page of the tropical project.
 - New structure 'tropicalCycle' 
 
 ##Status of current commands ##
-- Only currently available strategy is 'gfan'
+- _'isBalanced'_:
+- _'tropicalPrevariety'_:
+- _'isTropicalBasis'_:
+- _'stableIntersection'_:
+- _'tropicalVariety'_:
 
 ## Work for 'tomorrow': ##
 - Finish cleaning current functions and documentation.
