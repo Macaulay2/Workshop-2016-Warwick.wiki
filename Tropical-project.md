@@ -12,6 +12,12 @@ This is the wiki page of the tropical project.
 - _'stableIntersection'_:
 - _'tropicalVariety'_:
 
+##Known bugs##
+
+- tropicalVariety(Ideal) has a problem with the ring with new variable
+  being local or global
+- gfanInterface2 still has the "prefix bug" (JS has some fix)
+- Handling of the empty variety in gfanInterface2
 ## Work for 'tomorrow': ##
 - Finish cleaning current functions and documentation.
 - findMultiplicities can interact with Gfan
@@ -27,7 +33,17 @@ This is the wiki page of the tropical project.
 - tropicalVariety can take any ideal!
 
 ## Work for 'next year': ##
-- Full functionality on its own.
+The overall goal is to have a package that does all tropical
+computations that are feasible in M2, using whichever software package
+(gfan, Polymake, etc) is appropriate, in such a way that the end-user
+does not need to know anything the underlying software programs.  For
+example, gfan has limitations on what ideals it accepts, and the
+end-user does not need to know these.
 
+Many functions should have several different strategies implemented
+(eg, using gfan, Polymake, and an internal M2 version).
 
+Specific goals:	
+ - have stable intersection working with both the new gfan version
+   (once that's public) and Polymake.
 
