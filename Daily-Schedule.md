@@ -99,7 +99,7 @@ We will start promptly at 9am in MS.03 (Zeeman building)
   * A representative from each group explains for their plans the next day, next week, next month, and next year.
     * Guillem Blanco and Anton Leykin—D-modules
     * Ben Smith - Tropical
-    * Jakob Kroeker - random testing, random search (InfiniteTests)
+    * Jakob Kroeker - random testing, random search [InfiniteTests](https://github.com/jakobkroeker/infiniteTests.M2)
     * Alessio Sammartano - Residual Intersections
     * Andre Wagner - Polyhedra
     * Sara Perna and Alicia Tocino - Tangential Surface
