@@ -6,7 +6,7 @@ This is the wiki page of the tropical project.
 - New structure 'tropicalCycle' 
 
 ##Status of current commands ##
-- _'isBalanced'_: Works.
+- _'isBalanced'_: Works as long as you have Polymake installed.  Needs a non-Polymake strategy.
 - _'tropicalPrevariety'_: Works fine! 
 - _'isTropicalBasis'_: Works but needs ideals that are homogeneous.
 - _'stableIntersection'_: Does not not work - we have a Polymake issue.
