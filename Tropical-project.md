@@ -27,6 +27,7 @@ This is the wiki page of the tropical project.
 - Interaction with **'Polymake'** consistent.
 - Fix bug in tropicalVariety(Ideal) (DM to do). 
 - tropicalVariety can take any ideal without monomials 
+- Add more documentation and tests.
 
 ## Work for 'next month': ##
 - Implementation that uses **'Polyhedra.m2'** (Toronto!)
