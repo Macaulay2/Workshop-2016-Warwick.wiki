@@ -7,10 +7,10 @@ This is the wiki page of the tropical project.
 
 ##Status of current commands ##
 - _'isBalanced'_:
-- _'tropicalPrevariety'_: Works fine!
+- _'tropicalPrevariety'_: Works fine! 
 - _'isTropicalBasis'_: Works but needs ideals that are homogeneous.
-- _'stableIntersection'_:
-- _'tropicalVariety'_:
+- _'stableIntersection'_: Does not not work - we have a Polymake issue.
+- _'tropicalVariety'_: Works with homogeneous prime ideals that are declared to be homogeneous.
 
 ##Known bugs##
 
