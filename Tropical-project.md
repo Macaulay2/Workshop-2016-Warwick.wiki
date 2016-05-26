@@ -12,6 +12,7 @@ This is the wiki page of the tropical project.
 ## Work for 'next week': ##
 - Adding methods, rewrite **'gfanInterface2.m2'**. 
 - Interaction with **'Polymake'** consistent.
+- Fix bug in tropicalVariety(Ideal) (DM to do).  
 
 ## Work for 'next month': ##
 - Implementation that uses **'Polyhedra.m2'** (Toronto!)
