@@ -98,5 +98,5 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 * Thursday PM (Project summaries)
   * A representative from each group explains for their plans the next day, next week, next month, and next year.
     * Guillem Blanco and Anton Leykin—D-modules
-    * ??
+    * Ben Smith - Tropical
     * ??
