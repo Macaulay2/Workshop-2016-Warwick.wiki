@@ -25,14 +25,14 @@ This is the wiki page of the tropical project.
 - findMultiplicities can interact with Gfan
 
 ## Work for 'next week': ##
-- Adding methods, rewrite **'gfanInterface2.m2'**. 
-  (adapt to Polyhedra.m2, the prefix bug, handle empty varieties, handle symmetries)
 - Interaction with **'Polymake'** consistent.
 - Fix bug in tropicalVariety(Ideal) (DM to do). 
 - tropicalVariety can take any ideal without monomials 
 - Add more documentation and tests.
 
 ## Work for 'next month': ##
+- Adding methods, rewrite **'gfanInterface2.m2'**. 
+  (adapt to Polyhedra.m2, the prefix bug, handle empty varieties, handle symmetries, min/max convention)
 - Implementation that uses **'Polyhedra.m2'** (Toronto!)
 - tropicalVariety can take any ideal!
 
