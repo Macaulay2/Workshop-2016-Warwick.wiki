@@ -1,15 +1,17 @@
 This is the wiki page of the tropical project.
 
 # Summary Warwick Workshop 2016 #
-- Created Package **Tropical.m2**
+- Created Package **'Tropical.m2'**
 - Basic methods 'tropicalVariety', 'tropicalPrevariety', 'isTropicalBasis', 'stableIntersection'
 - New structure 'tropicalCycle' 
 
 ## Work for 'tomorrow': ##
 - Finish cleaning current functions and documentation.
+- Computation of 'multiplicities',...
 
 ## Work for 'next week': ##
-- Adding methods
+- Adding methods, rewrite **'gfanInterface2.m2'**. 
+- Interaction with **'Polymake'** consistent.
 
 ## Work for 'next month': ##
 - Implementation that uses **'Polyhedra.m2'** (Toronto!)
