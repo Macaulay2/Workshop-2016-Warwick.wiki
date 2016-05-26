@@ -92,7 +92,7 @@ We will start promptly at 9am in MS.03 (Zeeman building)
 
 * Thursday AM
   * Branden Stone—Visualize.m2
-  * Lars—Polyhedra.m2
+  * Lars Kastner—Polyhedra.m2
   * Jeff Sommars & Nathan Bliss—Exploiting Symmetry
 
 * Thursday PM (Project summaries)
