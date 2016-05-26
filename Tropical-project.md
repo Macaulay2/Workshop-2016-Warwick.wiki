@@ -51,3 +51,4 @@ Specific goals:
  - have stable intersection working with both the new gfan version
    (once that's public) and Polymake.
  - Handle non-constant coefficients
+ - Handle tropical projective space (more generally tropical toric varieties)
