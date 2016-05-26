@@ -100,3 +100,4 @@ We will start promptly at 9am in MS.03 (Zeeman building)
     * Guillem Blanco and Anton Leykin—D-modules
     * Ben Smith - Tropical
     * Jakob Kroeker - random testing 
+    * Alessio Sammartano - Residual Intersections
