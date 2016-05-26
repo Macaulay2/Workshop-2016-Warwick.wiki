@@ -1,18 +1,18 @@
 This is the wiki page of the tropical project.
 
-# Summary Warwick Workshop 2016: #
--Created Package "Tropical.m2" 
+# Summary Warwick Workshop 2016 #
+- Created Package "Tropical.m2" 
 
 ## Work for 'tomorrow': ##
--
+- Finish cleaning current functions and documentation.
 
 ## Work for 'next week': ##
--
+- Adding methods
 
 ## Work for 'next month': ##
-- Implement
+- Implementation that uses **'Polyhedra.m2'** (Toronto!)
 
 ## Work for 'next year': ##
-- Do
+- Full functionality on its own.
 
 
