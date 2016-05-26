@@ -101,3 +101,4 @@ We will start promptly at 9am in MS.03 (Zeeman building)
     * Ben Smith - Tropical
     * Jakob Kroeker - random testing 
     * Alessio Sammartano - Residual Intersections
+    * Andre Wagner - Polyhedra
