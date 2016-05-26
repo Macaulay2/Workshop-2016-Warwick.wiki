@@ -18,6 +18,7 @@ This is the wiki page of the tropical project.
   being local or global
 - gfanInterface2 still has the "prefix bug" (JS has some fix)
 - Handling of the empty variety in gfanInterface2
+- We aren't handling the min/max convention correctly.
 
 ## Work for 'tomorrow': ##
 - Finish cleaning current functions and documentation.
