@@ -5,6 +5,8 @@ This is the wiki page of the tropical project.
 - Basic methods 'tropicalVariety', 'tropicalPrevariety', 'isTropicalBasis', 'stableIntersection'
 - New structure 'tropicalCycle' 
 
+##Status of current commands ##
+- 
 ## Work for 'tomorrow': ##
 - Finish cleaning current functions and documentation.
 - Computation of 'multiplicities',...
@@ -19,5 +21,6 @@ This is the wiki page of the tropical project.
 
 ## Work for 'next year': ##
 - Full functionality on its own.
+
 
 
