@@ -7,6 +7,7 @@ This is the wiki page of the tropical project.
 
 ##Status of current commands ##
 - 
+
 ## Work for 'tomorrow': ##
 - Finish cleaning current functions and documentation.
 - Computation of 'multiplicities',...
