@@ -63,3 +63,10 @@ If the old ring is B, another is C=B[t,Join => false]
 Another is C=B[t], but then C is bigraded.
 The command flattenRing  takes a nested ring (B[R[t],s][a]) and get one ring with all the variables at the same height.  
 
+* What's the difference between "local x" and "symbol x" in a function.
+Answer:  apart from what it's initialised to, 
+local x
+x=3
+is the same as x:=3
+(Dan - fill in symbol?)
+* "getSymbol s" makes the symbol s in a new ring defined inside a function/package accessible to the user afterwards.  (check details on this).
