@@ -57,6 +57,8 @@ more than the previous line, and that everything else in the same block at the s
 * Question:  Do free resolutions for a monomial ideal take the fact that it's a monomial ideal into account?  Answer: No, not at the moment, though some other commands do take monomial improvements into account.
 * Question:  K(t) etc as coefficient rings - when useable?  Answers.  Working over frac(QQ[a,b]) is faster than it used to be.  The "old" way to do this would be to work over QQ[x,y,a,b, MonomialOder=>{2,2}].  Then the GB will be correct, just not reduced.  Which of these is faster depends on the problem.
 * Question:  How to change the monomial order on the ring? 
+
+
 One option is newRing ( oldRing, options).  e.g. S = newRing(R, MonomialOrder=>Lex)
 Question: What's the best way to add one more variable to a ring?
 If the old ring is B, another is C=B[t,Join => false]
@@ -70,3 +72,5 @@ x=3
 is the same as x:=3
 (Dan - fill in symbol?)
 * "getSymbol s" makes the symbol s in a new ring defined inside a function/package accessible to the user afterwards.  (check details on this).
+
+*  How to raise issues:  Go to Macaulay2/M2 on github, and click on issues.  Click on add new issues, and write something.  There is also the google group for more general "is there a command to do..."?
