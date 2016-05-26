@@ -104,3 +104,4 @@ We will start promptly at 9am in MS.03 (Zeeman building)
     * Andre Wagner - Polyhedra
     * Sara Perna and Alicia Tocino - Tangential Surface
     * Kaie Kubjas - Numerical Algebraic Geometry
+    * Branden Stone - Depth and Visualize
