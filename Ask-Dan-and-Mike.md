@@ -57,6 +57,7 @@ more than the previous line, and that everything else in the same block at the s
 * Question:  Do free resolutions for a monomial ideal take the fact that it's a monomial ideal into account?  Answer: No, not at the moment, though some other commands do take monomial improvements into account.
 
 
-Questions for Wednesday:
-* Discuss installPackage vs loadPackage with configurations
+Questions for Thursday:
+* Discuss installPackage vs loadPackage with configurations (not needed)
 * Defining polynomial rings inside a function without clashing with user symbols
+* K(t) etc as coefficient rings - when useable?
