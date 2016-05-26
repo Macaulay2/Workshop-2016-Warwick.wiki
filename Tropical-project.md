@@ -6,7 +6,7 @@ This is the wiki page of the tropical project.
 - New structure 'tropicalCycle' 
 
 ##Status of current commands ##
-- 
+- Only currently available strategy is 'gfan'
 
 ## Work for 'tomorrow': ##
 - Finish cleaning current functions and documentation.
