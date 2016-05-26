@@ -7,8 +7,8 @@ This is the wiki page of the tropical project.
 
 ##Status of current commands ##
 - _'isBalanced'_:
-- _'tropicalPrevariety'_:
-- _'isTropicalBasis'_:
+- _'tropicalPrevariety'_: Works fine!
+- _'isTropicalBasis'_: Works but needs ideals that are homogeneous.
 - _'stableIntersection'_:
 - _'tropicalVariety'_:
 
