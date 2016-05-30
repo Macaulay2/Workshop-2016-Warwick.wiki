@@ -15,7 +15,7 @@
 * Nina Otter
 * Dima Pasechnik
 * Sara Perna
-* Alessio Sammartano
+* [Alessio Sammartano](https://sites.google.com/site/alessiosammartano/)
 * Anna Seigal
 * [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith/)
 * [Mike Stillman](http://www.math.cornell.edu/~mike/)  
