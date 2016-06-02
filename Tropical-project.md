@@ -54,3 +54,4 @@ Specific goals:
  - Handle tropical projective space (more generally tropical toric varieties)
  - Tropical convexity
  - Add libraries of examples (e.g. Bergman fans of matroids, tropical curves of low degrees)
+ - Be able to handle unions of cones with multiplicities, as well as fans (cf output of geometric tropicalization, or tropical resultant/discriminant calculations).
